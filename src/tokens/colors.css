@@ -1,0 +1,153 @@
+:root {
+  /* Primary Colors - Replace with Figma values */
+  --color-primary-50: #f0f9ff;
+  --color-primary-100: #e0f2fe;
+  --color-primary-200: #bae6fd;
+  --color-primary-300: #7dd3fc;
+  --color-primary-400: #38bdf8;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0284c7;
+  --color-primary-700: #0369a1;
+  --color-primary-800: #075985;
+  --color-primary-900: #0c4a6e;
+  --color-primary-950: #082f49;
+
+  /* Neutral Colors - Replace with Figma values */
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-300: #d4d4d4;
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-500: #737373;
+  --color-neutral-600: #525252;
+  --color-neutral-700: #404040;
+  --color-neutral-800: #262626;
+  --color-neutral-900: #171717;
+  --color-neutral-950: #0a0a0a;
+
+  /* Interactive Colors */
+  --color-primary: #E6B800;
+  --color-primary-foreground: #030213;
+  --color-secondary: #F3F3F6;
+  --color-secondary-foreground: #030213;
+
+  /* Status Colors */
+  --color-destructive: #D4183D;
+  --color-destructive-foreground: #FFFFFF;
+  --color-success: #10B981;
+  --color-success-foreground: #FFFFFF;
+  --color-warning: #F59E0B;
+  --color-warning-foreground: #030213;
+  --color-info: #60A5FA;
+  --color-info-foreground: #030213;
+
+  /* Background Colors */
+  --color-background: #FFFFFF;
+  --color-background-elevated: #FFFFFF;
+  --color-foreground: #030213;
+
+  /* Card Colors */
+  --color-card: #FFFFFF;
+  --color-card-foreground: #030213;
+
+  /* Popover Colors */
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #030213;
+
+  /* Muted Colors */
+  --color-muted: #ECECF0;
+  --color-muted-foreground: #717182;
+
+  /* Accent Colors */
+  --color-accent: #E9EBEF;
+  --color-accent-foreground: #030213;
+
+  /* Border Colors */
+  --color-border: rgba(0, 0, 0, 0.1);
+  --color-border-strong: var(--color-neutral-300);
+  --color-input: transparent;
+  --color-ring: #B8B8B8;
+
+  /* Text Colors */
+  --color-text-primary: #030213;
+  --color-text-secondary: #717182;
+  --color-text-tertiary: var(--color-neutral-400);
+  --color-text-inverse: #FBFBFB;
+}
+
+.dark {
+  /* Primary Colors - Dark mode - Replace with Figma values */
+  --color-primary-50: #082f49;
+  --color-primary-100: #0c4a6e;
+  --color-primary-200: #075985;
+  --color-primary-300: #0369a1;
+  --color-primary-400: #0284c7;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #38bdf8;
+  --color-primary-700: #7dd3fc;
+  --color-primary-800: #bae6fd;
+  --color-primary-900: #e0f2fe;
+  --color-primary-950: #f0f9ff;
+
+  /* Neutral Colors - Dark mode - Replace with Figma values */
+  --color-neutral-50: #0a0a0a;
+  --color-neutral-100: #171717;
+  --color-neutral-200: #262626;
+  --color-neutral-300: #404040;
+  --color-neutral-400: #525252;
+  --color-neutral-500: #737373;
+  --color-neutral-600: #a3a3a3;
+  --color-neutral-700: #d4d4d4;
+  --color-neutral-800: #e5e5e5;
+  --color-neutral-900: #f5f5f5;
+  --color-neutral-950: #fafafa;
+
+  /* Interactive Colors - Dark mode */
+  --color-primary: #FFD322;
+  --color-primary-foreground: #030213;
+  --color-secondary: #454548;
+  --color-secondary-foreground: #FBFBFB;
+
+  /* Status Colors - Dark mode */
+  --color-destructive: #FF4D5C;
+  --color-destructive-foreground: #030213;
+  --color-success: #34D399;
+  --color-success-foreground: #030213;
+  --color-warning: #FBBF24;
+  --color-warning-foreground: #030213;
+  --color-info: #60A5FA;
+  --color-info-foreground: #030213;
+
+  /* Background Colors - Dark mode */
+  --color-background: #030213;
+  --color-background-elevated: #030213;
+  --color-foreground: #FBFBFB;
+
+  /* Card Colors - Dark mode */
+  --color-card: #030213;
+  --color-card-foreground: #FBFBFB;
+
+  /* Popover Colors - Dark mode */
+  --color-popover: #030213;
+  --color-popover-foreground: #FBFBFB;
+
+  /* Muted Colors - Dark mode */
+  --color-muted: #454548;
+  --color-muted-foreground: #B5B5BD;
+
+  /* Accent Colors - Dark mode */
+  --color-accent: #454548;
+  --color-accent-foreground: #FBFBFB;
+
+  /* Border Colors - Dark mode */
+  --color-border: #454548;
+  --color-border-strong: var(--color-neutral-700);
+  --color-input: #454548;
+  --color-ring: #707070;
+
+  /* Text Colors - Dark mode */
+  --color-text-primary: #FBFBFB;
+  --color-text-secondary: #B5B5BD;
+  --color-text-tertiary: var(--color-neutral-600);
+  --color-text-inverse: #030213;
+}
